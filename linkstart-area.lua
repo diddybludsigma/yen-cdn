@@ -1,6 +1,4 @@
--- linkstart area handler
--- Keeps AreaClient's Remotes.ClientError calls (raised on Lighting.FogEnd / Atmosphere Density
--- changes) local to this machine. Runs once; needs an executor with metamethod hooks, else a no-op.
+
 
 local env = type(getgenv) == "function" and getgenv() or nil
 if not env then return end
